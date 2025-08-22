@@ -1,0 +1,189 @@
+body {
+  font-family: 'Kalam', cursive;
+  padding: 20px;
+  background-color: #fff8f0;
+  color: #8b4513;
+}
+
+.container{
+    max-width: 1200px;
+    /* min-width: 920px; */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #ffffff;
+    color: #8b4513;
+    padding: 10px;
+    margin-bottom: 10px;
+    height: 150px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.logo.container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo{
+    max-width: 250px;
+    max-height: auto;
+    border-radius: 5px;
+}
+nav ul {  
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 15px;  
+    font-size: 24px;
+}
+
+nav a {
+    color: #8b4513;
+    text-decoration: none;
+}
+
+
+nav a:hover{
+    background-color: #8b4513;
+    color: #ffffff;
+}
+
+
+nav a:visited {
+    color: #703b09;
+}
+
+nav a:active {
+    color: #502a05;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+thead {
+    background-color: #8b4513;
+    color: white;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #f7f1e1;
+}
+
+#home {
+    background-color: #8b4513;
+    color: #ffffff;
+    padding: 20px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    font-size: 42px;
+    text-transform: uppercase;
+  
+}
+
+#produtos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* max-width: 600px; */
+    margin-bottom: 20px;
+}
+
+#produtos h2{
+    color: #8b4513;
+    margin-bottom: 10px;
+}
+
+.tabela-produtos{
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    
+}
+
+.tabela-produtos th, td{
+    border: 1px solid #8b4513;
+    padding: 8px;
+    text-align: center;
+}
+
+.tabela-produtos thead{
+    background-color: #8b4513;
+    color: #ffffff;
+
+}
+
+
+/* galeria */
+
+
+
+#galeria {
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.imagens {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.imagens img {
+    border-radius: 5px;
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.imagens img:hover{
+    transform: scale(1.05);
+}
+
+#contato{
+    margin-bottom: 20px;
+    
+}
+
+#contato h2,p {
+    display: flex;
+    justify-content: center;
+}
+
+footer {
+    background-color: #8b4513;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
